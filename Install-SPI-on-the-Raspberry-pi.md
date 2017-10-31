@@ -25,5 +25,27 @@ Now download the library that will allow us to use the SPI on python
 wget https://github.com/Gadgetoid/py-spidev/archive/master.zip
 ``` 
 
-unzip the downloaded zip file :&
+unzip the downloaded zip file :
+
+``` 
+unzip master.zip
+``` 
+
+Now go the the extracted folder 
+``` 
+cd py-spidev-master/
+``` 
+
+Install the library using :
+
+``` 
+python setupt.py install
+``` 
+For python3 do :
+
+``` 
+python3 setupt.py install
+``` 
+
+
 
