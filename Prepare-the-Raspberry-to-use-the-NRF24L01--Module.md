@@ -18,4 +18,4 @@ Then unzip the downloaded archive.
 
 You can find a file called lib_nrf24.py that we can use as our library to write python scripts to communicate with other nodes using the NRF24L01+ module.
 
-
+![RaspmBerry pi Setup](https://github.com/netmonster/RaspBerryPi_Arduino_Projects/blob/master/misc/SetupNRF24L01%2B_rpi.png)
