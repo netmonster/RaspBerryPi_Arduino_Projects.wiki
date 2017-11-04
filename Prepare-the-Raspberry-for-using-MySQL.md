@@ -4,8 +4,10 @@ In this tutorial, we present how to install the MYSQL server and configure the d
 # MySQL installation
 To prepare the raspberry to use mySQL, we have to install mysql and python wrappers :
 ```
-# sudo apt-get install mysql-server python-mysqldb
+# sudo apt-get install mysql-server python3-mysql.connector
 ```
+> If you use python 2 please install python-mysqldb instead of python3-mysql.connector. This tutorial is dedicated to python3 
+
 While installing, choose the root password.
 
 # Create the Database
@@ -43,3 +45,4 @@ CREATE TABLE tempdat(tdate DATE, ttime TIME, temperature NUMERIC, humidity NUMER
 
 Now that out database is created, We can populate it using our python software. in this example, we use the Logger.py script 
 
+sudo apt-get install mysql-server 
