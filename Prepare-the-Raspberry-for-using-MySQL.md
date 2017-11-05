@@ -38,7 +38,7 @@ Let's create our first table to the ATemp database :
 
 ```
 USE ATemps;
-CREATE TABLE tempdat(tdate DATE, ttime TIME, temperature NUMERIC, humidity NUMERIC);
+"CREATE TABLE tempdat(id MEDIUMINT NOT NULL AUTO_INCREMENT, sensorID TEXT,date DATE, time TIME, temperature NUMERIC, humidity NUMERIC, PRIMARY KEY (id));
 ```
 
 # Python code to connect the the database and send querries
