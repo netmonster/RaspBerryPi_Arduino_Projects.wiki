@@ -12,13 +12,13 @@ Now we need to change some directories privileges :
 sudo chown -R pi:www-data /var/www/html/
 sudo chmod -R 770 /var/www/html/
 ```
-# PHP5
+## PHP5
 To install php just do the following :
 ```
 sudo aptitude install php7.0
 ```
 
-# MySQL
+## MySQL
 
 Simply do as follow :
 
